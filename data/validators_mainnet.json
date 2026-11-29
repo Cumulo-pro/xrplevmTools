@@ -207,6 +207,7 @@
   "rpc": "https://rpc.xrpl.cumulo.org.es",
   "grpc": "grpc.xrpl.cumulo.org.es",
   "evm": "https://json-rpc.xrpl.cumulo.org.es",
+    "evm_ws": "wss://ws.xrpl.cumulo.org.es",
   "snapshot": "",
   "archive_snapshot": "https://cumulo.pro/services/xrplevm_mainnet/snapshot",
   "websocket": "",
