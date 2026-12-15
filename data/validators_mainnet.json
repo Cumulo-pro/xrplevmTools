@@ -198,6 +198,16 @@
     },
     "statesync_rpc": "https://xrp-rpc.polkachu.com:443"
   },
+    {
+    "name": "NodesHub",
+    "webservices": "https://services.nodeshub.net/",
+    "x": "Nodes_Hub",
+    "validatorlogo": "nodeshub.jpg",
+    "rpc": "https://xrplevm.rpc.nodeshub.online/ ",
+    "evm": "https://xrplevm.evm.nodeshub.online/",
+    "tools_url": {},
+    "tools_desc": {}
+  },
   {
   "name": "Cumulo",
   "webservices": "https://cumulo.pro/services/xrplevm/",
